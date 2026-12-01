@@ -1,0 +1,19 @@
+{
+  "description": "Curated, status-checked machine learning frameworks, libraries and tools for 2027 by language (Python, R, Julia, JS, Java, C++, Rust, Go, Swift, .NET) and task: deep learning, LLMs, MLOps, vector search, with best picks.",
+  "topics": [
+    "awesome",
+    "awesome-list",
+    "machine-learning",
+    "deep-learning",
+    "machine-learning-libraries",
+    "pytorch",
+    "scikit-learn",
+    "llm",
+    "mlops",
+    "data-science",
+    "python",
+    "artificial-intelligence",
+    "resources"
+  ],
+  "pages": true
+}

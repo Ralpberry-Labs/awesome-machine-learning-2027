@@ -1,0 +1,6 @@
+title: "Awesome Machine Learning 2027: Frameworks, Libraries and Tools by Language and Task"
+description: "Curated, status-checked machine learning frameworks, libraries and tools for 2027 by language (Python, R, Julia, JS, Java, C++, Rust, Go, Swift, .NET) and task: deep learning, LLMs, MLOps, vector search, with best picks."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
